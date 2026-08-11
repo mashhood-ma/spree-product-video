@@ -1,0 +1,17 @@
+<div class="space-y-4">
+  <div>
+    <%= label_tag "product_video_title", "Video title" %>
+    <%= text_field_tag "product_video[title]",
+      product.product_video&.title,
+      class: "form-input w-full",
+      placeholder: "Video title" %>
+  </div>
+
+  <div>
+    <%= label_tag "product_video_url", "Video URL" %>
+    <%= text_field_tag "product_video[url]",
+      product.product_video&.url,
+      class: "form-input w-full mb-6",
+      placeholder: "https://youtube.com/..." %>
+  </div>
+</div>

@@ -1,0 +1,7 @@
+require "spree_product_video/engine"
+require "spree_product_video/product_decorator"
+require "spree_product_video/products_controller_decorator"
+require "spree_product_video/product_serializer_decorator"
+
+module SpreeProductVideo
+end
